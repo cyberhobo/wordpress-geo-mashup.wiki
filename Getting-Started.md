@@ -1,12 +1,5 @@
-﻿#summary Installation, Upgrading, Configuration, Use, and Troubleshooting.
-#labels Featured,Phase-Deploy
-
+﻿
 This is the official Geo Mashup documentation. The sidebar lists the main pages.
-
-
-# System Requirements #
-
-As of version 1.6, WordPress 3.5 or higher is required. Geo Mashup is intended to support [the same MySql versions as WordPress](http://wordpress.org/about/requirements/), but not all configurations are tested. Please [submit an issue](http://code.google.com/p/wordpress-geo-mashup/issues/list) if you believe there's a problem with your version.
 
 # Installation and Upgrades #
 
@@ -16,7 +9,7 @@ Geo Mashup supports [standard WordPress methods](http://codex.wordpress.org/Mana
 
 After installing, activate the plugin (from the plugins list if you're not prompted). You should then go to Settings / Geo Mashup to configure it.
 
-# Getting Started #
+# Usage #
 
 Geo Mashup lets you save location information for various "objects" such as posts (including custom types), pages, users, and comments. You can then put these objects on maps in posts, pages, or just about anywhere else on your site.
 
