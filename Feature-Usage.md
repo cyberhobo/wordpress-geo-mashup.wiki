@@ -4,7 +4,7 @@ These are some of the common things you can do with Geo Mashup.
  * [Add Widgets](#widgets)
  * [Cluster Markers](#clustering)
  * [Add Taxonomies](#taxonomies)
- * [Add a Global Map Page](#global-map-page)
+ * [Add a Global Map Page](#global-mashup-page)
  * [Use Auto Zoom](#auto-zoom)
  * [Use KML for richer maps](#kml-attachments)
  * [Add a "show on map" link](#show-on-map-links)
