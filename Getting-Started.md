@@ -38,7 +38,7 @@ Notice the help link next at the bottom. Clicking this will display the instruct
 
 ## Add a Map ##
 
-You can put a map in any page or post by typing the shortcode `[geo_mashup_map]` into the editor. Look at the [[Tag-Reference]] for more options.
+You can put a map in any page or post by typing the shortcode `[geo_mashup_map]` into the editor. Look at the [[Tag Reference]] for more options.
 
 ### Single Map ###
 
@@ -50,15 +50,15 @@ If the post or page has no location, a Global Map of all located posts and pages
 
 ### Contextual Map ###
 
-You can put a map outside posts and pages by using the template tag `<?php echo GeoMashup::map(); ?>` to make a Contextual Map that shows the located items listed nearby. (Technically contextual maps include located items in the current global query results - usually that's the main list of posts, or the page being viewed). The TagReference has details for template tags.
+You can put a map outside posts and pages by using the template tag `<?php echo GeoMashup::map(); ?>` to make a Contextual Map that shows the located items listed nearby. (Technically contextual maps include located items in the current global query results - usually that's the main list of posts, or the page being viewed). The [[Tag Reference|Tag-Reference]] has details for template tags.
 
 ### Getting the wrong kind of map? ###
 
-There are situations when Geo Mashup won't output the kind of map you want. You can specify one of the types with the map\_content parameter, like `[geo_mashup_map map_content="single"]` or `<?php echo GeoMashup::map( "map_content=global" ); ?>`. See [TagReference#Query\_Variables](TagReference#Query_Variables.md) for details.
+There are situations when Geo Mashup won't output the kind of map you want. You can specify one of the types with the map\_content parameter, like `[geo_mashup_map map_content="single"]` or `<?php echo GeoMashup::map( "map_content=global" ); ?>`. See [[Tag-Reference#query_Variables]] for details.
 
 ## What's Next ##
 
-Now your imagination might go wild with the possibilities. Skim the rest of this page to see what's here. You might want to look at the [user-contributed guides](http://wiki.geo-mashup.org/guides) for ideas. When you're ready to add your map shortcodes and tags, look at the TagReference to see how far beyond a simple `[geo_mashup_map]` or `<?php echo GeoMashup::map(); ?>` you can go.
+Now your imagination might go wild with the possibilities. Skim the rest of this page to see what's here. You might want to look at the [user-contributed guides](http://wiki.geo-mashup.org/guides) for ideas. When you're ready to add your map shortcodes and tags, look at the [[Tag Reference]] to see how far beyond a simple `[geo_mashup_map]` or `<?php echo GeoMashup::map(); ?>` you can go.
 
 If you need help, you can offer to pay an amount of your choice for expert help at [WP Questions](http://wpquestions.com/affiliates/register/name/cyberhobo), or ask other users in the free [Google Group](http://groups.google.com/group/wordpress-geo-mashup-plugin).
 
@@ -125,7 +125,7 @@ You can create a map in the My Maps tab of the [Google Maps page](http://maps.go
 
 ## Add a "show on map" link to posts with a location ##
 
-You can add a link from any located item to your designated global map page, with the global map centered on the clicked item. Use the `[show_on_map_link]` shortcode tag for a single item, or the template tag `<?php echo GeoMashup::show_on_map_link(); ?>` to add links to all posts or pages. See the TagReference for details.
+You can add a link from any located item to your designated global map page, with the global map centered on the clicked item. Use the `[show_on_map_link]` shortcode tag for a single item, or the template tag `<?php echo GeoMashup::show_on_map_link(); ?>` to add links to all posts or pages. See the [[Tag Reference]] for details.
 
 ## Customize the info window and other content (templating) ##
 
@@ -147,7 +147,7 @@ WordPress Background: [Templates](http://codex.wordpress.org/Stepping_Into_Templ
 # More Feature Resources #
 
   * Most settings on the Geo Mashup settings page have a short description of the feature they enable. Those aren't repeated here, so look through them to be aware of top-level features.
-  * Look through the list of tags in the TagReference to see the growing variety of Geo Mashup capabilities.
+  * Look through the list of tags in the [[Tag Reference]] to see the growing variety of Geo Mashup capabilities.
   * See [guides](http://wiki.geo-mashup.org/guides) by users who share how they accomplished their Geo Mashup setup.
   * Code snippets [tagged wordpress-geo-mashup in Snipplr](http://snipplr.com/all/tags/wordpress-geo-mashup/)
   * [The Google Group](http://groups.google.com/group/wordpress-geo-mashup-plugin) has many more snippets and wisdom compiled over the ages.
