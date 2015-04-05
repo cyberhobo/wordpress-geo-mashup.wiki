@@ -3,7 +3,7 @@ These are some of the common things you can do with Geo Mashup.
 
 ## Widgets ##
 
-Shortcodes will work in a text widget.
+Shortcodes will work in a text widget, so you can use [geo_mashup_map] and [[Other Tags|Tag Reference]] within a widget.
 
 ### Geo Mashup Search Widget ###
 
@@ -83,5 +83,5 @@ WordPress Background: [Templates](http://codex.wordpress.org/Stepping_Into_Templ
 
 # APIs For More Customization #
 
-Most map customization is done via the [javascript API], while the [PHP API] applies mostly to map data.
+Most map customization is done via the [[javascript API]], while the [[PHP API]] applies mostly to map data.
 
