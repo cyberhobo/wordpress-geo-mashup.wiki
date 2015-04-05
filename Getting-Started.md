@@ -17,10 +17,10 @@ Geo Mashup lets you save location information for various "objects" such as post
 
 Geo Mashup uses the [mapstraction library](http://www.mapstraction.com) to offer a choice of map providers. Visit the Geo Mashup settings to choose one in the Overall tab. Your choice has some consequences:
 
-  * **Google Maps v2** support [expires soon](https://developers.google.com/maps/documentation/javascript/v2/reference).
   * **Google Maps v3** now supports clustering. An [API key](https://developers.google.com/maps/documentation/javascript/tutorial#api_key) is optional for this choice.
-  * **OpenLayers** does not yet include marker clustering, will not include the Google bar, and has some KML limitations. No API key is required for this choice.
-  * More choices are possible and likely to be added - get in touch if you want to contribute!
+  * **OpenLayers** no marker clustering, no API key required.
+  * **Leaflet** no marker clustering, no API key required.
+  * **Google Maps v2** support has expired
 
 ## Save locations for things like posts ##
 
