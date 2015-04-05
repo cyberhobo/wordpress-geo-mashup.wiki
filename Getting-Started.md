@@ -28,11 +28,11 @@ By default Geo Mashup won't show a map unless there is something like a located 
 
 When adding or editing a post or page, a Location area has been added near the bottom of the editor page:
 
-![http://wordpress-geo-mashup.googlecode.com/svn/wiki/images/post_editor_screenshot.jpg](http://wordpress-geo-mashup.googlecode.com/svn/wiki/images/post_editor_screenshot.jpg)
+![post editor screenshot](images/post_editor_screenshot.jpg)
 
 You can drag the location area closer nearer to the top of the page if you like. Click in the Find Location textbox and type a place name (like Chartre in this example) to do a search:
 
-![http://wordpress-geo-mashup.googlecode.com/svn/wiki/images/location_screenshot.jpg](http://wordpress-geo-mashup.googlecode.com/svn/wiki/images/location_screenshot.jpg)
+![location screenshot](images/location_screenshot.jpg)
 
 Notice the help link next at the bottom. Clicking this will display the instructions for other ways to search for a location. The location that will be saved is marked with a green pin. If there's already a location saved, you can change it or delete it.
 
