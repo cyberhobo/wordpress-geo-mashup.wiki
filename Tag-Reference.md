@@ -200,9 +200,9 @@ These affect the content and behavior of controls that interact with map content
 
 List results of a radius search, centered on the current post by default.  The default template is geo-mashup/default-templates/nearby-list.php - see comments there for instructions.
 
-Shortcode Tag: [geo\_mashup\_nearby\_list](geo_mashup_nearby_list.md)
+Shortcode Tag: `[geo_mashup_nearby_list]`
 
-Template Tag: <?php echo GeoMashup::nearby\_list(); ?>
+Template Tag: `<?php echo GeoMashup::nearby\_list(); ?>`
 
 Parameters:
   * **exclude\_object\_ids** - Comma separated list of IDs objects to exclude identified in combination with object\_name.
