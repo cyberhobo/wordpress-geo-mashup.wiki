@@ -91,7 +91,7 @@ Marker clustering is currently supported with Google maps only.
 
 For global maps with many markers, it can be more meaningful to see how many markers are in an area than masses of overlapping markers. Clustering does this for you. Because the problem is more severe at lower zoom levels, it's enabled by zoom level in the "Cluster Markers Until Zoom Level" setting for global maps.
 
-Clusters are represented by a partially transparent red circle icon. The minimum cluster size is 4 markers, and clicking a cluster will zoom to that area in the map. [Custom javascript](Documentation#Custom_JavaScript.md) code can modify these [MarkerClustererPlus options](http://google-maps-utility-library-v3.googlecode.com/svn/trunk/markerclustererplus/docs/reference.html#MarkerClustererOptions) using the 'markerClustererOptions' action.
+Clusters are represented by a partially transparent red circle icon. The minimum cluster size is 4 markers, and clicking a cluster will zoom to that area in the map. [[Custom javascript|Javascript-API]] code can modify these [MarkerClustererPlus options](http://google-maps-utility-library-v3.googlecode.com/svn/trunk/markerclustererplus/docs/reference.html#MarkerClustererOptions) using the 'markerClustererOptions' action.
 
 ## Taxonomies ##
 
@@ -121,7 +121,7 @@ You can also display KML files associated with the selected marker on a global m
 
 ### Creating a KML file ###
 
-You can create a map in the My Maps tab of the [Google Maps page](http://maps.google.com/) and save it as KML using [these instructions](http://rickcogley.blogspot.com/2008/08/exporting-googles-my-maps-as-kml.html).
+You can create a map using [Google My Maps](https://www.google.com/maps/d/) and save it as KML using [these instructions](https://support.google.com/mymaps/answer/3109452?hl=en).
 
 ## Add a "show on map" link to posts with a location ##
 
@@ -148,14 +148,13 @@ WordPress Background: [Templates](http://codex.wordpress.org/Stepping_Into_Templ
 
   * Most settings on the Geo Mashup settings page have a short description of the feature they enable. Those aren't repeated here, so look through them to be aware of top-level features.
   * Look through the list of tags in the [[Tag Reference]] to see the growing variety of Geo Mashup capabilities.
-  * See [guides](http://wiki.geo-mashup.org/guides) by users who share how they accomplished their Geo Mashup setup.
   * Code snippets [tagged wordpress-geo-mashup in Snipplr](http://snipplr.com/all/tags/wordpress-geo-mashup/)
   * [The Google Group](http://groups.google.com/group/wordpress-geo-mashup-plugin) has many more snippets and wisdom compiled over the ages.
-  * You can see [a fairly comprehensive list of enhancements](http://code.google.com/p/wordpress-geo-mashup/issues/list?can=1&q=type%3DEnhancement), with lots of related information.
+  * You can see [a fairly comprehensive list of completed enhancements](https://github.com/cyberhobo/wordpress-geo-mashup/issues?q=label%3AType-Enhancement+is%3Aclosed), with lots of related information.
 
 # APIs For More Customization #
 
-Most map customization is done via the [javascript API](JavaScriptApi.md), while the [PHP API](PhpApi.md) applies mostly to map data.
+Most map customization is done via the [javascript API], while the [PHP API] applies mostly to map data.
 
 # Known Issues and General Help #
 
@@ -173,7 +172,6 @@ Your domain name (cyberhobo.net, for me) is important to this plugin in a few wa
 
   1. If you'd just like an expert answer to your question quickly, use [WP Questions](http://wpquestions.com/affiliates/register/name/cyberhobo) and mention that your question is about Geo Mashup.
   1. Make sure you haven't missed anything relevant in the documentation above.
-  1. See if the [wiki for user-contributed documentation](http://wiki.geo-mashup.org/) has what you need.
-  1. Search [our Google Group](http://groups.google.com/group/wordpress-geo-mashup-plugin). This is the place for questions and help - if you think there's a bug in the plugin, go to the next step.
-  1. Check the [issues page](http://code.google.com/p/wordpress-geo-mashup/issues/list) to see if your problem has been reported yet, and if so what progress has been made on it. Only unresolved issues are listed by default, it might be worth searching solved issues to look for workarounds.
+  1. Search the [volunteer support group](http://groups.google.com/group/wordpress-geo-mashup-plugin)for previous discussions of the issue. If you think there's a bug in the plugin, go to the next step.
+  1. Check the [issues page](https://github.com/cyberhobo/wordpress-geo-mashup/issues) to see if your problem has been reported yet, and if so what progress has been made on it. Only unresolved issues are listed by default, it might be worth searching solved issues to look for workarounds.
   1. Submit a new issue if your problem is not there.
