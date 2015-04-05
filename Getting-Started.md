@@ -38,7 +38,7 @@ Notice the help link next at the bottom. Clicking this will display the instruct
 
 ## Add a Map ##
 
-You can put a map in any page or post by typing the shortcode `[geo_mashup_map]` into the editor. Look at the TagReference for more options.
+You can put a map in any page or post by typing the shortcode `[geo_mashup_map]` into the editor. Look at the [[TagReference]] for more options.
 
 ### Single Map ###
 
