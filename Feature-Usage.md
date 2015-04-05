@@ -1,7 +1,7 @@
 ﻿
 These are some of the common things you can do with Geo Mashup.
 
- * [[#add-widgets]]
+ * [Add Widgets](#add-widgets)
  
 ## Add Widgets ##
 
