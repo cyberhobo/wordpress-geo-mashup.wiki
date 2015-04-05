@@ -19,4 +19,4 @@ For Contributors
 External Links
 
  * [WordPress plugin directory](http://wordpress.org/plugins/geo-mashup)
- * [donate](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=11045324)
+ * [Donate](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=11045324)
