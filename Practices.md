@@ -17,4 +17,4 @@ It would be great if a list that simple could keep Geo Mashup coherent and progr
 
 In practice, the survival of the project has demanded that these goals bend to a more practical one:
 
-  * Make Geo Mashup a very flexible, customizable tool the authors can use to keep themselves alive while they work on it
+  * Make Geo Mashup a very flexible, customizable tool that contributors can use in their projects to help them live to contribute again
