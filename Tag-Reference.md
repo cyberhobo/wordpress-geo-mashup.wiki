@@ -1,4 +1,27 @@
-﻿# Geo Mashup Tag Formats #
+﻿About Tags
+
+ * [Tag formats](#tag-formats)
+   * [Shortcode](#shortcode-parameters)
+   * [Template](#template-tag-parameters)
+
+Available Tags
+
+ * [Category Name](#category-name)
+ * [Full Post](#full-post)
+ * [List Located Posts](#list-located-posts)
+ * [List Located Posts By Area](#list-located-posts-by-area)
+ * [Location Info](#location-info)
+ * *[Map](#map)*
+ * [Location Info](#location-info)
+ * [Nearby List](#nearby-list)
+ * [Post Coordinates](#post-coordinates)
+ * [Save Location](#save-location)
+ * [Show on Map Link](#show-on-map-link)
+ * [Tabbed Term Index](#tabbed-term-index)
+ * [Term Legend](#term-legend)
+ * [Visible Posts List](#visible-posts-list)
+
+# Tag Formats #
 
 Tags in post and page content use standard WordPress [Shortcode format](http://codex.wordpress.org/Shortcode_API). Template tags have also been updated to use standard [template tag parameter format](http://codex.wordpress.org/Template_Tags/How_to_Pass_Tag_Parameters) in WordPress templates. These formats are not complicated - the following examples should be all you need to understand them.
 
@@ -6,7 +29,9 @@ Tags in post and page content use standard WordPress [Shortcode format](http://c
 
 Here's an example of a tag you might put into a post or page:
 
-`[geo_mashup_map height="200" width="400" zoom="2" add_overview_control="false" add_map_type_control="false"]`
+```
+[geo_mashup_map height="200" width="400" zoom="2" add_overview_control="false" add_map_type_control="false"]
+```
 
 The tag is `geo_mashup_map`, after which any number of parameters are specified. Any parameters that are not specified will use a default value from the Geo Mashup Options. If the post or page has a location saved, single default settings are used, otherwise the global defaults are used.
 
@@ -14,7 +39,9 @@ The tag is `geo_mashup_map`, after which any number of parameters are specified.
 
 To get a similar map in a template, use template tag syntax:
 
-`<?php echo GeoMashup::map('height=200&width=400&zoom=2&add_overview_control=false&add_map_type_control=false');?>`
+```
+<?php echo GeoMashup::map('height=200&width=400&zoom=2&add_overview_control=false&add_map_type_control=false');?>
+```
 
 Note the 'echo' before GeoMashup. This is PHP for "display it right here", and as such is commonly used with template tags.
 
@@ -304,7 +331,3 @@ Template Tag: `<?php echo GeoMashup::visible_posts_list() ?>`
 
 Parameters:
   * **for\_map** - the name of the map this list should work with. Required if the map has a name, otherwise uses the first map on the page.
-
-# Help, Comments #
-
-Comments and questions are welcome in [our Google Group](http://groups.google.com/group/wordpress-geo-mashup-plugin). Bugs and feature requests go in the [issue tracker](http://code.google.com/p/wordpress-geo-mashup/issues/list). Search both - your answer may be there!
