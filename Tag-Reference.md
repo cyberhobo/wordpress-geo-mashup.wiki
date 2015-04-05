@@ -315,7 +315,7 @@ Order will now be alphabetical by default.
 
 You can use one of the many plugins available to change the term order.  Since plugins use varying additional fields for ordering terms, I've made a simple extension method for changing the sort field.  Just add a define to your wp-config.php or theme functions.php:
 
-define( 'GEO\_MASHUP\_TERM\_ORDER\_FIELD', 'menu\_order' );
+`define( 'GEO\_MASHUP\_TERM\_ORDER\_FIELD', 'menu\_order' );`
 
 Other plugins might use 'term\_order', 'custom\_order', etc.
 
