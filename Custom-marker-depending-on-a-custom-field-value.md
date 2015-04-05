@@ -9,7 +9,7 @@ The following code can be used to monitor some events, and show special marker f
 
  1. Add the following to the functions.php file of your theme (WP_DIRECTORY/wp-content/themes/YOUR_THEME/functions.php) :
 
-```
+```php
 function my_geo_mashup_locations_json_filter( $json_properties, $queried_object ) {
        $post_id = $queried_object->object_id;
        $key = 'KEY_OF_YOUR_DATE_CUSTOM_FIELD';
@@ -35,7 +35,7 @@ Replace the following:
 
  2. In case you already didn't, install the Geo Mashup custom plugin, as mentioned here, and add the following to the file custom.js in geo-mashup-custom folder (create the file if doesn't exist):
 
-```
+```php
 GeoMashup.addAction( 'objectIcon', function( properties, object ) {
        // Use a special icon in case the custom 'complete' var is set to 1
        if ( object.my_complete == 1 ) { 
