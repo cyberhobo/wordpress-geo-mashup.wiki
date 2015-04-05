@@ -9,7 +9,7 @@ The following code can be used to monitor some events, and show special marker f
 
 # Steps #
 
- 1. Add the following to the functions.php file of your theme (WP_DIRECTORY/wp-content/themes/YOUR_THEME/functions.php) :
+Add the following to the functions.php file of your theme (WP_DIRECTORY/wp-content/themes/YOUR_THEME/functions.php) :
 
 ```php
 function my_geo_mashup_locations_json_filter( $json_properties, $queried_object ) {
@@ -35,7 +35,7 @@ Replace the following:
 
 *KEY_OF_YOUR_DATE_CUSTOM_FIELD* :: Put here the key of the custom field you want to take the date from. Note that it should be in the following format: YYYY-MM-DD. If you used More Fields plugin to add the date field, like I did, then just choose 'date' as the field type. If using More Fields plugin, you can specify the key you want for the field from 'Custom field key' option. Remember to keep the quotation marks.
 
- 2. In case you already didn't, install the Geo Mashup custom plugin, as mentioned [[here|Javascript API]], and add the following to the file custom.js in geo-mashup-custom folder (create the file if doesn't exist):
+In case you already didn't, install the Geo Mashup custom plugin, as mentioned [[here|Javascript API]], and add the following to the file custom.js in geo-mashup-custom folder (create the file if doesn't exist):
 
 ```php
 GeoMashup.addAction( 'objectIcon', function( properties, object ) {
