@@ -1,7 +1,9 @@
 ﻿
 These are some of the common things you can do with Geo Mashup.
 
-## Widgets ##
+ * [[#add-widgets]]
+ 
+## Add Widgets ##
 
 Shortcodes will work in a text widget, so you can use [geo_mashup_map] and [[Other Tags|Tag Reference]] within a widget.
 
