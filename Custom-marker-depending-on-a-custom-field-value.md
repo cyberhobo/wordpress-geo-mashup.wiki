@@ -1,3 +1,5 @@
+This is a user-contributed guide.
+
 # Introduction #
 
 What is going to be implemented in this tutorial is the ability to show a special map marker for the post according to a custom date field value. The code compares the date entered in the custom field to today's date and show the configured special marker in case that date is passed.
@@ -33,7 +35,7 @@ Replace the following:
 
 *KEY_OF_YOUR_DATE_CUSTOM_FIELD* :: Put here the key of the custom field you want to take the date from. Note that it should be in the following format: YYYY-MM-DD. If you used More Fields plugin to add the date field, like I did, then just choose 'date' as the field type. If using More Fields plugin, you can specify the key you want for the field from 'Custom field key' option. Remember to keep the quotation marks.
 
- 2. In case you already didn't, install the Geo Mashup custom plugin, as mentioned here, and add the following to the file custom.js in geo-mashup-custom folder (create the file if doesn't exist):
+ 2. In case you already didn't, install the Geo Mashup custom plugin, as mentioned [[here|Javascript API]], and add the following to the file custom.js in geo-mashup-custom folder (create the file if doesn't exist):
 
 ```php
 GeoMashup.addAction( 'objectIcon', function( properties, object ) {
