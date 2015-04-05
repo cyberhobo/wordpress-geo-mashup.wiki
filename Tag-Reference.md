@@ -12,7 +12,6 @@ Available Tags
  * [List Located Posts By Area](#list-located-posts-by-area)
  * [Location Info](#location-info)
  * *[Map](#map)*
- * [Location Info](#location-info)
  * [Nearby List](#nearby-list)
  * [Post Coordinates](#post-coordinates)
  * [Save Location](#save-location)
