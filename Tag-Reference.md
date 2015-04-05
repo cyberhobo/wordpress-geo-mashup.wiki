@@ -56,7 +56,7 @@ Template Tag: `<?php echo GeoMashup::category_name(); ?>`
 
 ## Full Post ##
 
-For use with a global map created with the [TagReference#Map](TagReference#Map.md) tag.
+For use with a global map created with the [Map](#map) tag.
 
 Displays full post content for the currently selected marker of a global map.
 
@@ -67,7 +67,7 @@ Template Tag: `<?php echo GeoMashup::full_post(); ?>`
 Parameters:
   * **for\_map** - the name of the map this tag should work with. Required if the map has a name, otherwise uses the first map on the page.
 
-> ## List Located Posts ##
+## List Located Posts ##
 
 Inserts a list of all posts with location information.
 
@@ -76,7 +76,7 @@ Shortcode Tag: `[geo_mashup_list_located_posts]`
 Template Tag: `<?php echo GeoMashup::list_located_posts(); ?>`
 
 Parameters:
-You can use [TagReference#Query\_Variables](TagReference#Query_Variables.md) with this tag.
+You can use [query variables](#query-variables) with this tag.
 
 ## List Located Posts By Area ##
 
@@ -91,7 +91,7 @@ Template Tag: `<?php echo GeoMashup::list_located_posts_by_area() ?>`
 Parameters:
   * **include\_address** - true (omit for false). Includes post address when available.
 
-You can aslo use [TagReference#Query\_Variables](TagReference#Query_Variables.md) with this tag.
+You can also use [query variables](#query-variables) with this tag.
 
 ## Location Info ##
 
@@ -221,8 +221,7 @@ Parameters:
 ## Post Coordinates ##
 
 This is currently only available as a template tag which you can use to display the coordinates
-stored for a page or post. Have a look at [Issue 134](http://code.google.com/p/wordpress-geo-mashup/issues/detail?id=134)
-for good examples of usage.
+stored for a page or post. Have a look at [Issue 134](https://github.com/cyberhobo/wordpress-geo-mashup/issues/134) for good examples of usage.
 
 Template Tag: `<?php $coordinates_array = GeoMashup::post_coordinates() ?>`
 
@@ -269,7 +268,7 @@ Deprecated, use Tabbed Term Index tag.
 
 ## Tabbed Term Index ##
 
-For use with a global map created with the [TagReference#Map](TagReference#Map.md) tag.
+For use with a global map created with the [Map](#map) tag.
 
 Generates output that lists located posts by category in markup that can be styled as tabs.
 Subcategories are included in their parent category tab under their own heading. Click on post
@@ -293,7 +292,7 @@ Parameters:
 
 ## Term Legend ##
 
-For use with a global map created with the [TagReference#Map](TagReference#Map.md) tag.
+For use with a global map created with the [Map](#map) tag.
 
 Inserts a table or list of colored map pins and the taxonomy terms they go with (category by default). Checkboxes will show or hide category markers on the map.
 
