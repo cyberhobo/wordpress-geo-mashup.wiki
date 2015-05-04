@@ -4,6 +4,7 @@ For Users
  * [[Feature Usage]]
  * [[Tag Reference]]
  * [[Requirements]]
+ * [[How To Guides]]
  * [[Support]]
 
 For Developers
