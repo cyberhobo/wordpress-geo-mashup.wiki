@@ -6,6 +6,7 @@ These are some of the common things you can do with Geo Mashup.
  * [Add Taxonomies](#taxonomies)
  * [Add a Global Map Page](#global-mashup-page)
  * [Use Auto Zoom](#auto-zoom)
+ * [Category Lines](#category-lines)
  * [Use KML for richer maps](#kml-attachments)
  * [Add a "show on map" link](#show-on-map-links)
  * [Customize the info window and other content](#templating)
@@ -45,6 +46,12 @@ Create a page, include the `[geo_mashup_map]` shortcode in it, and select the pa
 ## Auto Zoom ##
 
 Zoom levels can be set to 'auto', in both settings and tags. The zoom level is calculated to show all the content on the map. A consequence of this is that the content must first be added to the map before the final zoom level is set, and this operation may be visible when the map loads.
+
+## Category Lines ##
+
+At the bottom of Settings / Geo Mashup / Global Maps is a table of your categories. To enable connecting lines between posts of a category, select a color and enter a maximum zoom level for the category. Use a zoom level of 20 to always draw the line, or leave blank to never draw it.
+
+Posts are connected in Geo Date order. By default the geo date is set to the post creation date, but you can change it in the post editor under Location / Geo Date.
 
 ## KML Attachments ##
 
