@@ -14,7 +14,7 @@ Until version 1.4, Geo Mashup used only v2 of the Google Maps API for maps, and 
 
 So if you have Geo Mashup javascript customizations for Google v2, they may not work with a new map provider. Calls to the [Google Maps API v2](http://code.google.com/apis/maps/documentation/javascript/v2/reference.html) need to be replaced with calls to the [mapstraction API](http://mapstraction.com/mxn/build/latest/docs/) or the API of the provider you choose. The key changes are:
 
-  * **properties.map\_api** identifies the map API in use, currently 'google', 'googlev3', or 'openlayers'.
+  * **properties.map\_api** identifies the map API in use, currently 'google', 'googlev3', 'leaflet', or 'openlayers'.
   * **map** the map object is an instance of mxn.Mapstraction for 'googlev3' and 'openlayers'. Other objects like markers are instances of the corresponding mapstraction object.
 
 To help keep custom javascript small and specific to a particular provider API, Geo Mashup loads the custom javascript file according to this file name scheme:
