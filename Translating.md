@@ -6,10 +6,10 @@ The nuts and bolts are explained well on the [WordPress handbook page](https://d
 
 # Where to send the files #
 
-There is an [issue for each translation](http://code.google.com/p/wordpress-geo-mashup/issues/list?can=2&q=translation). You can create a new issue if yours doesn't exist yet, or "star" the existing issue to be notified of new comments on it. Translation files can be attached to the issue or any comment on the issue.
+There is an [issue for each translation](https://github.com/cyberhobo/wordpress-geo-mashup/labels/Type-Translation). You can create a new issue if yours doesn't exist yet, or "star" the existing issue to be notified of new comments on it. Translation files can be attached to the issue or any comment on the issue.
 
 # Staying up to date #
 
-There are language changes in major releases of Geo Mashup, and sometimes minor ones. I'll try to update the [Geo Mashup POT file](https://wordpress-geo-mashup.googlecode.com/git/lang/GeoMashup.pot) as early as possible before a new release to give translators time to regenerate their PO and MO files. **To know when this file changes** you can check [for new commits](https://code.google.com/p/wordpress-geo-mashup/source/list?path=/lang/GeoMashup.pot).
+There are language changes in major releases of Geo Mashup, and sometimes minor ones. I'll try to update the [Geo Mashup POT file](https://wordpress-geo-mashup.googlecode.com/git/lang/GeoMashup.pot) as early as possible before a new release to give translators time to regenerate their PO and MO files. **To know when this file changes** you can check [for new commits](https://github.com/cyberhobo/wordpress-geo-mashup/commits/master/lang/GeoMashup.pot).
 
 Thanks for translating Geo Mashup!
