@@ -2,7 +2,7 @@ Geo Mashup uses the language tools provided by WordPress to enable you to contri
 
 # How it Works #
 
-The nuts and bolts are explained well on the [WordPress handbook page](https://developer.wordpress.org/plugins/internationalization/localization/#poedit) that explains how to translate WordPress plugins. The [Geo Mashup POT file](https://wordpress-geo-mashup.googlecode.com/git/lang/GeoMashup.pot) is the starting point for new translations.
+The nuts and bolts are explained well on the [WordPress handbook page](https://developer.wordpress.org/plugins/internationalization/localization/#poedit) that explains how to translate WordPress plugins. The [Geo Mashup POT file](https://raw.githubusercontent.com/cyberhobo/wordpress-geo-mashup/master/lang/GeoMashup.pot) is the starting point for new translations.
 
 # Where to send the files #
 
@@ -10,6 +10,6 @@ There is an [issue for each translation](https://github.com/cyberhobo/wordpress-
 
 # Staying up to date #
 
-There are language changes in major releases of Geo Mashup, and sometimes minor ones. I'll try to update the [Geo Mashup POT file](https://wordpress-geo-mashup.googlecode.com/git/lang/GeoMashup.pot) as early as possible before a new release to give translators time to regenerate their PO and MO files. **To know when this file changes** you can check [for new commits](https://github.com/cyberhobo/wordpress-geo-mashup/commits/master/lang/GeoMashup.pot).
+There are language changes in major releases of Geo Mashup, and sometimes minor ones. I'll try to update the [Geo Mashup POT file](https://raw.githubusercontent.com/cyberhobo/wordpress-geo-mashup/master/lang/GeoMashup.pot) as early as possible before a new release to give translators time to regenerate their PO and MO files. **To know when this file changes** you can check [for new commits](https://github.com/cyberhobo/wordpress-geo-mashup/commits/master/lang/GeoMashup.pot).
 
 Thanks for translating Geo Mashup!
