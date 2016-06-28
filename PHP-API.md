@@ -221,6 +221,30 @@ Arguments:
 
   * **$query\_args** - array of [TagReference#Query\_Variables](TagReference#Query_Variables.md).
 
+## geo\_mashup\_search\_query\_location\_text ##
+
+Modify the geo search text before it is geocoded.
+
+Arguments:
+
+  * **$location_text** - the location search string
+  
+Example:
+
+```
+/* add country to the geo mashup search */
+add_filter( 'geo_mashup_search_query_post', 'my_geo_mashup_search_query_post_filter');
+
+
+function my_geo_mashup_search_query_post_filter($geo_post_args){
+
+    if(!is_array($geo_post_args)) {return; }
+    $geo_post_args['location_text'] = $geo_post_args['location_text'].',Canada';
+
+    return $geo_post_args;
+}
+```
+
 ## geo\_mashup\_static\_map ##
 
 Modify the image HTML for static maps.
