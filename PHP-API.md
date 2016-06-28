@@ -233,15 +233,14 @@ Example:
 
 ```
 /* add country to the geo mashup search */
-add_filter( 'geo_mashup_search_query_post', 'my_geo_mashup_search_query_post_filter');
+add_filter( 'geo_mashup_search_query_location_text', 'my_geo_mashup_search_query_location_text_filter');
 
 
-function my_geo_mashup_search_query_post_filter($geo_post_args){
+function my_geo_mashup_search_query_location_text_filter($location_text){
+    if(!is_string($location_text) ) {return; }
+    $location_text = $location_text.',DE';
 
-    if(!is_array($geo_post_args)) {return; }
-    $geo_post_args['location_text'] = $geo_post_args['location_text'].',Canada';
-
-    return $geo_post_args;
+    return $location_text;
 }
 ```
 
