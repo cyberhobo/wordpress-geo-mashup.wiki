@@ -161,6 +161,46 @@ Arguments:
 
 Some Geo Mashup data can be altered using these [WordPress filters](http://codex.wordpress.org/Plugin_API#Filters).
 
+## geo\_mashup\_load\_location\_editor
+
+Allows you to load the location editor in places other than the default admin post editor and user profile forms. Many uses have [been discussed](https://github.com/cyberhobo/wordpress-geo-mashup/issues/350) for this, but the essence is that the scripts that power the location editor will only be enqueued when this filter return true.
+
+Arguments:
+  * **$load_flag** - whether to enqueue location editor assets
+  
+### Example ###
+
+This will load location editor assets for the BuddyPress front editor. Note that the editor markup must also be present in the form, which can be accomplished with this template tag: `<?php echo GeoMashupUserUIManager::get_instance()->print_form(); ?>`.
+
+```
+
+add_filter( 'geo_mashup_load_location_editor', 'filter_geo_mashup_load_location_editor' );
+
+/**
+
+ * Load location editor on the BuddyPress user profiles
+
+ */
+
+function filter_geo_mashup_load_location_editor( $load_flag ) {
+
+    global $user_id;
+
+    if ( bp_is_user_profile() ) {
+
+	$user_id = bp_displayed_user_id();
+
+        return true;
+
+    } 
+
+    
+
+    return $load_flag;
+
+}
+```
+
 ## geo\_mashup\_locations\_json\_object ##
 
 Allows you to change the object data that gets sent to a map. Called once for each object.
