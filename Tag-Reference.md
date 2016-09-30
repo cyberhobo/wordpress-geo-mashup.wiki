@@ -174,6 +174,7 @@ These affect the appearance or behavior of the map.
   * **click\_to\_load\_text** - the text displayed in the click-to-load pane.
   * **cluster\_max\_zoom** - Integer zoom level. The highest level to cluster markers. Not used by default (blank).
   * **enable\_scroll\_wheel\_zoom** - true or false. Enables the use of a mouse scroll wheel to zoom the map.
+  * **enable\_street\_view** - true or false. Default is true. Enables the "peg man" on Google maps only.
   * **height** - the height of the map in pixels
   * **load\_empty\_map** - true or false. Loads a map even if the query for markers return no results. Default is false.
   * **load\_kml** - url of a KML file. Displays the KML file on the map.
