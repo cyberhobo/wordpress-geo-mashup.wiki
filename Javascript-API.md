@@ -4,7 +4,7 @@ JavaScript allows marker customization and other fine control over map behavior.
 
 # Installation #
 
-You'll install and activate the [Geo Mashup Custom plugin](http://wordpress-geo-mashup.googlecode.com/files/geo-mashup-custom-1.0.zip). This plugin will never be upgraded, and so provides a safe place for your edited files so they aren't overwritten by upgrades.
+You'll install and activate the [Geo Mashup Custom plugin](https://github.com/cyberhobo/geo-mashup-custom/archive/1.0.zip). This plugin will never be upgraded, and so provides a safe place for your edited files so they aren't overwritten by upgrades.
 
 If you need icon images, check out the [Google Maps Icons](http://code.google.com/p/google-maps-icons/) project.
 
@@ -112,7 +112,7 @@ GeoMashup.addAction( 'loadedMap', function ( properties, mxn ) {
 
 All of the Geo Mashup methods and action events are listed in the [JavaScript API reference](http://code.cyberhobo.net/jsdoc/geo-mashup-1.8/symbols/GeoMashup.html).
 
-There are more examples in [user wiki guides](http://wiki.geo-mashup.org/guides). It can also be very useful to view the source of the custom javascript files of [the author's projects](http://www.cyberhobo.net/my-work) and the user ExamplesInAction.
+There are more examples in [user wiki guides](https://github.com/cyberhobo/wordpress-geo-mashup/wiki/How-To-Guides). It can also be very useful to view the source of the custom javascript files of [the author's projects](http://www.cyberhobo.net/my-work) and the user ExamplesInAction.
 
 ## Location Editor API ##
 
