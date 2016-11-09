@@ -11,3 +11,7 @@ There are some functional tests that make use of the WordPress test framework. `
 # Ant
 
 [Apache Ant](https://ant.apache.org/) is used as a build tool. Once installed in your environment, `ant` will create a distribution ZIP file in a `build` folder. It runs tests, builds a POT file, and compresses javascript files among other things. At some point we'll probably migrate to a Node or PHP build tool.
+
+## Others
+
+Some other tools, mostly used by the Ant build, are found in the `tools` folder.
