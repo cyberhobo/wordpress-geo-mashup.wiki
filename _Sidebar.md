@@ -14,6 +14,7 @@ For Developers
  
 For Contributors
 
+ * [[Tools]] 
  * [[Practices]] 
  * [[Translating]]
  
