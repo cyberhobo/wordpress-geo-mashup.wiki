@@ -91,7 +91,7 @@ Template Tag: `<?php echo GeoMashup::list_located_posts_by_area() ?>`
 Parameters:
   * **include\_address** - true (omit for false). Includes post address when available.
 
-You can also use [query variables](#query-variables) with this tag.
+Currently query variables do not work with this tag.
 
 ## Location Info ##
 
