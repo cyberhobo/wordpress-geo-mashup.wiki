@@ -4,9 +4,7 @@ JavaScript allows marker customization and other fine control over map behavior.
 
 # Installation #
 
-You'll install and activate the [Geo Mashup Custom plugin](https://github.com/cyberhobo/geo-mashup-custom/archive/1.0.zip). This plugin will never be upgraded, and so provides a safe place for your edited files so they aren't overwritten by upgrades.
-
-If you need icon images, check out the [Google Maps Icons](http://code.google.com/p/google-maps-icons/) project.
+You'll install and activate the [Geo Mashup Custom plugin](https://github.com/cyberhobo/geo-mashup-custom/archive/1.0.zip). This plugin will never be upgraded, and so provides a safe place for your edited files so they aren't overwritten by upgrades, so you can safely add files to the `geo-mashup-custom` folder (usually in `wp-content/plugins`).
 
 # JavaScript and map providers #
 
