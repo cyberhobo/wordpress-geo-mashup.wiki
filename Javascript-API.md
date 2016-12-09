@@ -8,22 +8,11 @@ You'll install and activate the [Geo Mashup Custom plugin](https://github.com/cy
 
 # JavaScript and map providers #
 
-Until version 1.4, Geo Mashup used only v2 of the Google Maps API for maps, and custom javascript would be written only for that API. Version 1.4 still supports that API, but uses the Mapstraction library to enable more map providers, and now custom javascript can be written for Mapstraction or even tailored to specific map providers.
-
-So if you have Geo Mashup javascript customizations for Google v2, they may not work with a new map provider. Calls to the [Google Maps API v2](http://code.google.com/apis/maps/documentation/javascript/v2/reference.html) need to be replaced with calls to the [mapstraction API](http://mapstraction.com/mxn/build/latest/docs/) or the API of the provider you choose. The key changes are:
-
-  * **properties.map\_api** identifies the map API in use, currently 'google', 'googlev3', 'leaflet', or 'openlayers'.
-  * **map** the map object is an instance of mxn.Mapstraction for 'googlev3' and 'openlayers'. Other objects like markers are instances of the corresponding mapstraction object.
-
 To help keep custom javascript small and specific to a particular provider API, Geo Mashup loads the custom javascript file according to this file name scheme:
 
 `custom-<provider>.js`
 
-Where `<provider>` is currently google, googev3, or openlayers. If that doesn't exist, but the provider is not google, this file is used for general Mapstraction customizations:
-
-`custom-mxn.js`
-
-And if that is not present or appropriate, the original is loaded:
+Where `<provider>` is currently googev3, leaflet, or openlayers. If that doesn't exist, but the provider is not google, this file is used for general Mapstraction customizations:
 
 `custom.js`
 
@@ -37,31 +26,6 @@ You may also add custom javascript for the back end location editor in the file:
 
 The API is based on an event interface that invokes callback functions for named actions. As an example we'll use the 'loadedMap' action to add a Flickr layer of squirrel pictures to the map.
 
-If you're targeting the old Google v2 map provider, this code could go in a file named `custom-google.js`:
-
-```
-
-// An Example Google Maps API v2 customization
-
-GeoMashup.addAction( 'loadedMap', function ( properties, map ) {
-	var kml;
-
-	// Load some KML only into global maps - for instance pictures of squirrels
-
-	if (properties.map_content == 'global') {
-
-		// Make the Google Maps API v2 calls to add a Flickr KML layer
-		kml = new google.maps.GeoXml("http://api.flickr.com/services/feeds/geo/?g=52241987644@N01&lang=en-us&format=kml");
-		map.addOverlay(kml);
-
-	}
-
-} );
-
-```
-
-Any other map provider can be targeted in a `custom-mxn.js` file, but it will only work if the provider supports the features used:
-
 ```
 
 // An Example Mapstraction customization
@@ -72,8 +36,6 @@ GeoMashup.addAction( 'loadedMap', function ( properties, map ) {
 
 	if (properties.map_content == 'global') {
 
-		// Make the Mapstraction call to add a Flickr KML layer
-		// This will only work with a provider that supports it (googlev3 does, openlayers doesn't)
 		map.addOverlay( 'http://api.flickr.com/services/feeds/geo/?g=52241987644@N01&lang=en-us&format=kml' );
 
 	}
