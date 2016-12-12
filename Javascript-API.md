@@ -1,20 +1,23 @@
-JavaScript allows marker customization and other fine control over map behavior.
-
+The JavaScript API allows marker customization and other fine control over map behavior.  
 
 
 # Installation #
 
-You'll install and activate the [Geo Mashup Custom plugin](https://github.com/cyberhobo/geo-mashup-custom/archive/1.0.zip). This plugin will never be upgraded, and so provides a safe place for your edited files so they aren't overwritten by upgrades, so you can safely add files to the `geo-mashup-custom` folder (usually in `wp-content/plugins`).
+You'll install and activate the [Geo Mashup Custom plugin](https://github.com/cyberhobo/geo-mashup-custom/archive/1.0.zip). This plugin will never be upgraded, and so provides a safe place for your edited files so they aren't overwritten by upgrades. That means you can safely add files to the `geo-mashup-custom` folder (usually in `wp-content/plugins`).
 
 # JavaScript and map providers #
+
+JavaScript can be written using [Mapstraction](https://github.com/mapstraction/mxn/wiki) to work with any map provider, or a single provider can be targeted. Examples of both approaches follow.
+
+## File names
 
 To help keep custom javascript small and specific to a particular provider API, Geo Mashup loads the custom javascript file according to this file name scheme:
 
 `custom-<provider>.js`
 
-Where `<provider>` is currently googev3, leaflet, or openlayers. If that doesn't exist, but the provider is not google, this file is used for general Mapstraction customizations:
+Where `<provider>` is currently googev3, leaflet, or openlayers. If that doesn't exist, this file is used for general Mapstraction customizations:
 
-`custom.js`
+`custom.js` (or `custom-mxn.js` for backward compatbility)
 
 # Back end editor customization #
 
