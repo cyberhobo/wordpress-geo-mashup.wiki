@@ -5,7 +5,7 @@ For Users
  * [[Tag Reference]]
  * [[Requirements]]
  * [[How To Guides]]
- * [[Support]]
+ * [[Integrations]]
 
 For Developers
 
