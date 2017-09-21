@@ -11,6 +11,7 @@ For Developers
 
  * [[Javascript API]]
  * [[PHP API]]
+ * [[Snippets]]
  
 For Contributors
 
