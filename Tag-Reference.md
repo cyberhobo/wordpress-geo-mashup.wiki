@@ -210,6 +210,7 @@ Parameters:
   * **limit** - A maximum number of items to map.
   * **location\_text** - place name or address of search center. Not used by default.
   * **map\_cat** - the ID of the category to display. Accepts a comma separated list of IDs and IDs preceded by a minus sign are excluded, like the [WordPress query\_posts cat parameter](http://codex.wordpress.org/Class_Reference/WP_Query#Category_Parameters).
+  * **map\_post\_type** - Possible values: post, page, or custom post types. A comma separated list of post types to include in the list. Default is "any".
   * **near\_lat** - latitude of search center. Not used by default.
   * **near\_lng** - longitude of search center. Not used by default.
   * **object\_id** - the ID of a located object as search center. This object will be excluded from results. Default is the current loop object.
