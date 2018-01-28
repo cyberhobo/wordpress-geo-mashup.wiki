@@ -203,7 +203,7 @@ List results of a radius search, centered on the current post by default.  The d
 
 Shortcode Tag: `[geo_mashup_nearby_list]`
 
-Template Tag: `<?php echo GeoMashup::nearby\_list(); ?>`
+Template Tag: `<?php echo GeoMashup::nearby_list(); ?>`
 
 Parameters:
   * **exclude\_object\_ids** - Comma separated list of IDs objects to exclude identified in combination with object\_name.
