@@ -44,6 +44,18 @@ To get a similar map in a template, use template tag syntax:
 
 Note the 'echo' before GeoMashup. This is PHP for "display it right here", and as such is commonly used with template tags.
 
+Template tags take parameters as an array instead of a string, which is useful if you want to pass a variable value:
+
+```
+<?php
+echo GeoMashup::map([
+  'height' => 200,
+  'width' => 400,
+  'map_content' => $a_wp_query
+]);
+?>
+```
+
 # Tags #
 
 ## Category Name ##
