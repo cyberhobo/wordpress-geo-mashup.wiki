@@ -17,10 +17,13 @@ Geo Mashup lets you save location information for various "objects" such as post
 
 Geo Mashup uses the [mapstraction library](http://www.mapstraction.com) to offer a choice of map providers. Visit the Geo Mashup settings to choose one in the Overall tab. Your choice has some consequences:
 
-  * **Google Maps v3** now supports clustering. An [API key](https://developers.google.com/maps/documentation/javascript/tutorial#api_key) is optional for this choice.
+  * **Google Maps v3** now supports clustering. An [API key](https://developers.google.com/maps/documentation/javascript/get-api-key) is now required.
   * **OpenLayers** no marker clustering, no API key required.
   * **Leaflet** no marker clustering, no API key required.
-  * **Google Maps v2** support has expired
+
+### Google Maps Costs ###
+
+Google now tracks usage of [Dynamic Maps](https://developers.google.com/maps/billing/understanding-cost-of-use#dynamic-maps) and offers a monthly $200 credit for "free" usage and a [pricing calculator](https://mapsplatformtransition.withgoogle.com/calculator) to estimate costs above that.
 
 ## Save locations for things like posts ##
 
