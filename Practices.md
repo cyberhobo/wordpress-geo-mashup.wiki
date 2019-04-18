@@ -5,6 +5,7 @@ Some improvements the author has striven for:
 
   * Conform to the [WordPress Coding Standards](http://codex.wordpress.org/WordPress_Coding_Standards)
   * Add [Inline Documentation](http://codex.wordpress.org/Inline_Documentation)
+  * Make sure existing tests pass, and add tests for new features
   * Research and make good use of WordPress interfaces when they exist
   * Mimic WordPress use, design, and implemenation patterns, especially where they work well
   * Tie as much development work as possible into the Issue Tracker for user participation
