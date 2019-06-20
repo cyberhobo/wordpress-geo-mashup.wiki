@@ -134,28 +134,28 @@ Arguments:
 Called when a new location is added.
 
 Arguments:
-  * location**- the location added**
+  * **location** - the location added
 
 ## geo\_mashup\_updated\_location ##
 
 Called when a new location is updated.
 
 Arguments:
-  * location**- the location updated**
+  * **location** - the location updated
 
 ## geo\_mashup\_deleted\_object\_location ##
 
 Called when an object location is deleted.
 
 Arguments:
-  * object\_location**- the object location deleted**
+  * **object\_location** - the object location deleted
 
 ## geo\_mashup\_deleted\_location ##
 
 Called when an location is deleted.
 
 Arguments:
-  * location**- the object location deleted**
+  * **location** - the object location deleted
 
 # Filters #
 
@@ -252,6 +252,14 @@ Modify the orderby clause of a map query.
 ## geo\_mashup\_locations\_limits ##
 
 Modify the limit clause of a map query.
+
+## geo\_mashup\_map\_content ##
+
+Modify the HTML content of a map tag (usually an iframe in a div).
+
+Arguments: 
+
+  * **$content** - the map HTML.
 
 ## geo\_mashup\_search\_query\_args ##
 
