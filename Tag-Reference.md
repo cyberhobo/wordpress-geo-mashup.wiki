@@ -192,6 +192,7 @@ These affect the appearance or behavior of the map.
   * **load\_kml** - url of a KML file. Displays the KML file on the map.
   * **map\_control** - !GSmallZoomControl, !GSmallMapControl, !GLargeMapControl, !GSmallZoomControl3d, !GLargeMapControl3D
   * **map\_type** - G\_NORMAL\_MAP, G\_SATELLITE\_MAP, G\_HYBRID\_MAP, G\_PHYSICAL\_MAP
+  * **marker\_default_color** - red, lime, blue, orange, yellow, aqua, green, silver, maroon, olive, navy, purple, gray, teal, fuchsia, white, black. Default is red.
   * **marker\_min\_zoom** - hide markers until zoom level, 0 to 20
   * **marker\_select\_info\_window** - true or false. Enables the opening of the info window when a marker is selected. Default is true.
   * **marker\_select\_highlight** - true or false. Enables highlighting of a marker when it is selected. Default is false.
