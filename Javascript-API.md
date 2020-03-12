@@ -15,7 +15,7 @@ To help keep custom javascript small and specific to a particular provider API, 
 
 `custom-<provider>.js`
 
-Where `<provider>` is currently googev3, leaflet, or openlayers. If that doesn't exist, this file is used for general Mapstraction customizations:
+Where `<provider>` is currently googlev3, leaflet, or openlayers. If that doesn't exist, this file is used for general Mapstraction customizations:
 
 `custom.js` (or `custom-mxn.js` for backward compatbility)
 
