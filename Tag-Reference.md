@@ -174,7 +174,6 @@ Some fields, like locality\_name and postal\_code, will only work if reverse geo
 These affect the appearance or behavior of the map.
 
   * **add\_map\_control** - true or false. Adds zoom/pan controls.
-  * **add\_google\_bar** - true or false. Replaces the Google logo with Google's small map search interface. Default is false.
   * **add\_map\_type\_control** - Possible values: G\_NORMAL\_MAP, G\_SATELLITE\_MAP, G\_SATELLITE\_3D\_MAP, G\_HYBRID\_MAP, G\_PHYSICAL\_MAP. Comma separated list of map types to include in the map type control. Not used by default (blank).
   * **add\_overview\_control** - true or false. Adds the overview control.
   * **auto\_info\_open** - true or false. Opens the info window of the most recent or link source post.
