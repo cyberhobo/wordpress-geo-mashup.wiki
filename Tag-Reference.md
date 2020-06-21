@@ -150,7 +150,7 @@ Some fields, like locality\_name and postal\_code, will only work if reverse geo
   * **exclude\_object\_ids** - Comma separated list of IDs objects to exclude identified in combination with object\_name.
   * **limit** - A maximum number of items to map.
   * **locality\_name** - A locality name, usually city or town.
-  * **map\_cat** - the [ID of the category](https://bobwp.com/find-post-page-category-id-wordpress/) to display. Accepts a comma separated list of IDs and IDs preceded by a minus sign are excluded, like the [WordPress query\_posts cat parameter](http://codex.wordpress.org/Class_Reference/WP_Query#Category_Parameters).
+  * **map\_cat** - the [ID of the category](https://www.wpbeginner.com/beginners-guide/how-to-find-post-category-tag-comments-or-user-id-in-wordpress/) to display. Accepts a comma separated list of IDs and IDs preceded by a minus sign are excluded, like the [WordPress query\_posts cat parameter](http://codex.wordpress.org/Class_Reference/WP_Query#Category_Parameters).
   * **map\_content** - global, single, contextual, or a [WP\_Query object](http://codex.wordpress.org/Class_Reference/WP_Query). Overrides the default content of a map. The WP\_Query object is only an option for the template tag, and will include only posts returned by the query on the map.
   * **map\_offset** - number of posts to displace or skip over. Default is 0.
   * **map\_post\_type** - Possible values: post, page, or custom post types. A comma separated list of post types to include on the map. Default is "any".
