@@ -34,6 +34,8 @@ Here's an example of a tag you might put into a post or page:
 
 The tag is `geo_mashup_map`, after which any number of parameters are specified. Any parameters that are not specified will use a default value from the Geo Mashup Options. If the post or page has a location saved, single default settings are used, otherwise the global defaults are used.
 
+Some parameters take ID values, here's [a nice guide to finding those in WordPress](https://www.wpbeginner.com/beginners-guide/how-to-find-post-category-tag-comments-or-user-id-in-wordpress/). 
+
 ## Template Tag Parameters ##
 
 To get a similar map in a template, use template tag syntax:
