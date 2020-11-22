@@ -31,7 +31,7 @@ Marker clustering is currently supported with Google maps only.
 
 For global maps with many markers, it can be more meaningful to see how many markers are in an area than masses of overlapping markers. Clustering does this for you. Because the problem is more severe at lower zoom levels, it's enabled by zoom level in the "Cluster Markers Until Zoom Level" setting for global maps.
 
-Clusters are represented by a partially transparent red circle icon. The minimum cluster size is 4 markers, and clicking a cluster will zoom to that area in the map. [[Custom javascript|Javascript-API]] code can modify these [MarkerClustererPlus options](http://google-maps-utility-library-v3.googlecode.com/svn/trunk/markerclustererplus/docs/reference.html#MarkerClustererOptions) using the 'markerClustererOptions' action.
+Clusters are represented by a partially transparent red circle icon. The minimum cluster size is 4 markers, and clicking a cluster will zoom to that area in the map. [[Custom javascript|Javascript-API]] code can modify these [clusterer options](https://gmaps-marker-clusterer.github.io/gmaps-marker-clusterer/#reference-options) using the [markerClustererOptions](https://code.cyberhobo.net/jsdoc/geo-mashup-1.8/symbols/GeoMashup.html#event:markerClustererOptions) action.
 
 ## Taxonomies ##
 
