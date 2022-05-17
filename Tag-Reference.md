@@ -120,7 +120,7 @@ Accepted Parameters:
   * **fields** - Possible values: address, geo\_date, lat, lng, locality\_name, admin\_code, country\_code, postal\_code, saved\_name. The fields admin\_name and country\_name will work also, but be aware that this will trigger a GeoNames lookup the first name. Results are cached for subsequent queries. Comma delimited list of fields to print. Default is address.
   * **separator** - Text to print between field values. Default is a comma.
   * **format** - If supplied, used as a format template for output, similar to [PHP's sprintf() format](http://php.net/manual/en/function.sprintf.php).
-  * **obect\_name** - Possible values: post, user, comment. If supplied, used with object\_id to display information about an object other than the "current" contextual object.
+  * **object\_name** - Possible values: post, user, comment. If supplied, used with object\_id to display information about an object other than the "current" contextual object.
   * **object\_id** - Integer ID. If supplied, used with object\_name to display information about an object other than the "current" contextual object.
 
 ## Map ##
