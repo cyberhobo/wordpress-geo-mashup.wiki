@@ -71,7 +71,7 @@ You can create a map using [Google My Maps](https://www.google.com/maps/d/) and 
 
 ## Show on map links ##
 
-You can add a link from any located item to your designated global map page, with the global map centered on the clicked item. Use the `[show_on_map_link]` shortcode tag for a single item, or the template tag `<?php echo GeoMashup::show_on_map_link(); ?>` to add links to all posts or pages. See the [[Tag Reference]] for details.
+You can add a link from any located item to your designated global map page, with the global map centered on the clicked item. Use the `[geo_mashup_show_on_map_link]` shortcode tag for a single item, or the template tag `<?php echo GeoMashup::show_on_map_link(); ?>` to add links to all posts or pages. See the [[Tag Reference]] for details.
 
 ## Templating ##
 
