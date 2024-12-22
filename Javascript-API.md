@@ -3,7 +3,7 @@ The JavaScript API allows marker customization and other fine control over map b
 
 # Installation #
 
-You'll install and activate the [Geo Mashup Custom plugin](https://github.com/cyberhobo/geo-mashup-custom/archive/1.0.1.zip). This plugin will never be upgraded, and so provides a safe place for your edited files so they aren't overwritten by upgrades. That means you can safely add files to the `geo-mashup-custom` folder (usually in `wp-content/plugins`).
+You'll install and activate the [Geo Mashup Custom plugin](https://github.com/cyberhobo/geo-mashup-custom/archive/refs/tags/1.0.2.zip). This plugin is rarely updated, and so provides a safe place for your edited files so they aren't overwritten by upgrades. That means you can safely add files to the `geo-mashup-custom` folder (usually in `wp-content/plugins`).
 
 # JavaScript and map providers #
 
